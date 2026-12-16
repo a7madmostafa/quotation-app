@@ -1,0 +1,6 @@
+streamlit>=1.49
+pandas
+openpyxl
+python-docx
+pymupdf
+ezdxf
